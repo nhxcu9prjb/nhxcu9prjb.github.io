@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豹豹碰碰大作战成就_豹豹碰碰大作战全成就攻略_豹豹碰碰大作战隐藏成就解锁</title>
+<meta name="description" content="豹豹碰碰大作战成就全收录：主线成就、隐藏成就、限时活动成就与收集类成就的解锁条件、达成技巧与进度管理方法，帮玩家高效完成豹豹碰碰大作战成就图鉴。">
+<meta name="keywords" content="豹豹碰碰大作战成就,豹豹碰碰大作战全成就,隐藏成就,成就攻略">
+<meta name="theme-color" content="#1f4d6b">
+<link rel="canonical" href="https://www.baobaopengpeng.example/achievements">
+<style>
+:root{
+  --brand:#1f4d6b;
+  --brand-2:#2f7f9e;
+  --accent:#f2a03d;
+  --accent-2:#ffd08a;
+  --ink:#1a2530;
+  --ink-soft:#41505e;
+  --muted:#6b7a88;
+  --line:#dbe4ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,54,79,.08);
+  --shadow-hover:0 16px 40px rgba(24,54,79,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.55rem,4.2vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,2.2vw,1.28rem);color:var(--ink)}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#20303c;padding:.6em 1em;border-radius:0 0 8px 0;z-index:100}
+.skip:focus{left:0}
+/* HEADER */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.18rem;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.5px;text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo .paw{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45em .8em;border-radius:999px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:600;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e8f1f6;color:var(--brand);text-decoration:none;outline:none}
+nav.main a:focus-visible{box-shadow:0 0 0 3px rgba(47,127,158,.35)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5em .9em;border-radius:10px;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+/* HERO */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(242,160,61,.28),transparent 60%),
+    linear-gradient(160deg,#123448 0%,#1f4d6b 46%,#2f7f9e 100%);
+  color:#f3f9fc;padding:clamp(2.4rem,7vw,4.6rem) 0 clamp(2.6rem,7vw,4.4rem);
+}
+.hero .wrap{display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero .tag{
+  display:inline-block;background:rgba(255,208,138,.18);border:1px solid rgba(255,208,138,.5);
+  color:var(--accent-2);padding:.25em .8em;border-radius:999px;font-size:.82rem;
+  letter-spacing:1px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,2vw,1.12rem);color:#d9ecf5;max-width:36em}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.6rem}
+.stat{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:12px;padding:.7rem 1.1rem;min-width:110px;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--accent-2);line-height:1.2}
+.stat span{font-size:.8rem;color:#c8e0ec;letter-spacing:.5px}
+.hero-art{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(6,25,38,.45);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+/* BUTTONS */
+.btn{
+  display:inline-block;padding:.7em 1.4em;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn-primary{background:var(--accent);color:#20303c;box-shadow:0 8px 20px rgba(242,160,61,.35)}
+.btn-primary:hover{background:#ffb257;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#eaf4f9;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px}
+/* SECTIONS */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head p{color:var(--ink-soft)}
+.eyebrow{color:var(--accent);font-weight:800;letter-spacing:2px;font-size:.8rem;text-transform:uppercase;margin-bottom:.4rem}
+/* GRID CARDS */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bcd5e2}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6rem}
+.card .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap}
+.pill{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.16em .7em;border-radius:999px;
+  background:#e8f1f6;color:var(--brand-2);letter-spacing:.5px;
+}
+.pill.hot{background:#fdeeda;color:#a9620f}
+.pill.hide{background:#eae6fa;color:#5b46b8}
+.pill.live{background:#e2f4ec;color:var(--ok)}
+/* FILTER TABS */
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45em 1.1em;border-radius:999px;cursor:pointer;font-weight:700;font-size:.9rem;
+  transition:all .18s ease;
+}
+.tab:hover{border-color:var(--brand-2);color:var(--brand)}
+.tab[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tab:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;padding:.72em 1em;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);font-family:inherit;
+}
+.search-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,127,158,.18)}
+.count-hint{font-size:.86rem;color:var(--muted);align-self:center}
+.empty{
+  display:none;padding:2rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+/* ACHIEVEMENT LIST ITEM */
+.ach{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.ach:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover);border-color:#bcd5e2}
+.ach .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;
+  background:linear-gradient(135deg,#e8f1f6,#d6e8f1);color:var(--brand);
+}
+.ach h3{font-size:1.03rem;margin-bottom:.25rem}
+.ach p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.ach .tags{margin-top:.45rem;display:flex;gap:.4rem;flex-wrap:wrap}
+.ach-actions{display:flex;flex-direction:column;gap:.45rem;align-items:flex-end}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.3em .85em;font-size:.82rem;cursor:pointer;font-weight:700;
+  transition:all .16s;min-width:84px;text-align:center;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.mini-btn.done{background:#e2f4ec;border-color:#a9dcc7;color:var(--ok)}
+.mini-btn.liked{background:#fdeeda;border-color:#f0c89a;color:#a9620f}
+/* GUIDE / ARTICLE */
+.article-flow{max-width:52rem}
+.article-flow h3{margin-top:1.6rem}
+.article-flow ul,.article-flow ol{color:var(--ink-soft);padding-left:1.3em;margin:0 0 1em}
+.article-flow li{margin-bottom:.4em}
+.callout{
+  border-left:4px solid var(--accent);background:#fff8ee;border-radius:0 12px 12px 0;
+  padding:1rem 1.2rem;margin:1.2rem 0;color:#6b4a19;font-size:.94rem;
+}
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:#f4f8fb}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .22s ease;color:var(--brand-2)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;color:var(--ink-soft);font-size:.94rem}
+/* PROGRESS PANEL */
+.panel{
+  background:linear-gradient(150deg,#123448,#1f4d6b 60%,#2f7f9e);
+  color:#eef7fb;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  box-shadow:0 20px 50px rgba(18,52,72,.28);
+}
+.panel h2{color:#fff}
+.panel p{color:#cfe4ee}
+.progress-bar{height:14px;border-radius:999px;background:rgba(255,255,255,.16);overflow:hidden;margin:1rem 0 .6rem}
+.progress-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .4s ease}
+.progress-meta{display:flex;justify-content:space-between;font-size:.86rem;color:#cfe4ee;flex-wrap:wrap;gap:.5rem}
+.progress-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+/* TABLE */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+caption{caption-side:top;text-align:left;padding:1rem 1.2rem .4rem;font-weight:700;color:var(--brand)}
+th,td{padding:.8rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);color:var(--ink-soft)}
+th{background:#eef5f9;color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7fbfd}
+tbody tr:last-child td{border-bottom:0}
+/* FOOTER */
+footer.site{
+  background:#12313f;color:#b9d3de;padding:2.6rem 0 1.6rem;font-size:.9rem;
+}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.4rem}
+footer.site a{color:#b9d3de}
+footer.site a:hover{color:var(--accent-2)}
+footer .bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fb2c1;font-size:.82rem;
+}
+/* TOAST */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,120%);
+  background:#1a2530;color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:200;opacity:0;
+  transition:transform .28s ease,opacity .28s ease;pointer-events:none;max-width:90vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+/* BACK TO TOP */
+.to-top{
+  position:fixed;right:18px;bottom:80px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(18,52,72,.3);opacity:0;visibility:hidden;
+  transition:opacity .25s,visibility .25s,transform .2s;z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+/* RESPONSIVE */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-art{max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(24,54,79,.12);padding:.6rem 0 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem;padding:0 4vw}
+  nav.main a{padding:.7em .8em;border-radius:10px}
+  .nav-toggle{display:inline-block}
+  .nav-bar{position:relative;flex-wrap:nowrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .ach{grid-template-columns:auto 1fr;grid-template-areas:"icon body" "acts acts"}
+  .ach .icon{grid-area:icon}
+  .ach > div:nth-child(2){grid-area:body}
+  .ach-actions{grid-area:acts;flex-direction:row;justify-content:flex-start;flex-wrap:wrap}
+  footer.site .cols{grid-template-columns:1fr;gap:1.4rem}
+  .hero-stats .stat{flex:1 1 40%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;transition-duration:.001ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="豹豹碰碰大作战成就 首页">
+      <span class="paw" aria-hidden="true">🐾</span>豹豹碰碰大作战成就
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">成就概览</a></li>
+        <li><a href="#list">成就图鉴</a></li>
+        <li><a href="#guide">解锁指南</a></li>
+        <li><a href="#progress">进度管理</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="tag">成就档案 · 2026 冬季修订版</span>
+        <h1 id="heroTitle">豹豹碰碰大作战成就全览：从入门到满图鉴的完整路线</h1>
+        <p class="lead">把零散的对局经验整理成可执行的成就清单。这里收录豹豹碰碰大作战成就的主线、隐藏、收集与限时活动四类目标，标注判定条件、推荐打法与常见失败原因，帮助你在不浪费体力的前提下，把豹豹碰碰大作战成就进度稳稳推到满格。</p>
+        <div class="hero-stats">
+          <div class="stat"><b>128</b><span>收录成就条目</span></div>
+          <div class="stat"><b>24</b><span>隐藏成就</span></div>
+          <div class="stat"><b>9</b><span>活动限定成就</span></div>
+          <div class="stat"><b>96%</b><span>可单人完成率</span></div>
+        </div>
+        <div style="margin-top:1.8rem;display:flex;gap:.8rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#list">查看成就图鉴</a>
+          <a class="btn btn-ghost" href="#guide">阅读解锁指南</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=900&q=70"
+             alt="豹豹碰碰大作战成就中的豹形角色在暖色灯光下专注对局的画面" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Achievement Overview</div>
+        <h2 id="overviewTitle">豹豹碰碰大作战成就的四大分类</h2>
+        <p>豹豹碰碰大作战成就体系并非简单堆数量，而是按玩法深度分层。理解分类逻辑，比逐条硬刷更省时间：主线成就负责引导节奏，隐藏成就考验观察力，收集成就奖励长期投入，活动成就则是阶段性的额外加分项。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="pill">主线</span>
+          <h3>推进型成就</h3>
+          <p>随关卡推进自然解锁，覆盖首胜、连胜、连击、通关等基础节点。这类成就数量最多，也是成就总分的主要来源，建议优先清理，能显著提升图鉴完成度。</p>
+          <div class="meta"><span>共 62 条</span><span>难度 ★☆☆</span></div>
+        </article>
+        <article class="card">
+          <span class="pill hide">隐藏</span>
+          <h3>条件触发成就</h3>
+          <p>不显示具体条件，需要在特定地图、特定碰撞顺序或极短时间内完成操作才会点亮。豹豹碰碰大作战的隐藏成就多与“碰碰”的连锁判定有关，是最能拉开差距的一类。</p>
+          <div class="meta"><span>共 24 条</span><span>难度 ★★★</span></div>
+        </article>
+        <article class="card">
+          <span class="pill hot">收集</span>
+          <h3>图鉴与外观成就</h3>
+          <p>围绕角色、皮肤、道具、称号累计获得数量结算。看着慢，但胜在稳定，日常对局顺带就能推进。建议每周固定检查一次收集缺口，避免遗漏限时外观。</p>
+          <div class="meta"><span>共 33 条</span><span>难度 ★★☆</span></div>
+        </article>
+        <article class="card">
+          <span class="pill live">活动</span>
+          <h3>限时挑战成就</h3>
+          <p>跟随赛季与节日活动开放，错过需等待复刻。豹豹碰碰大作战成就中活动类条目通常带时间戳，建议开服第一周就完成基础档，后期再补高分档。</p>
+          <div class="meta"><span>共 9 条</span><span>难度 ★★☆</span></div>
+        </article>
+        <article class="card">
+          <span class="pill">社交</span>
+          <h3>协同与对战成就</h3>
+          <p>双人联机、好友对战、房间观战等场景触发。部分成就需要配合，例如“同回合双方各完成一次连锁”，找固定搭档会比随机匹配快得多。</p>
+          <div class="meta"><span>共 18 条</span><span>难度 ★★☆</span></div>
+        </article>
+        <article class="card">
+          <span class="pill">技巧</span>
+          <h3>操作精度成就</h3>
+          <p>瞄准角度、蓄力时长、单局无失误等硬指标。这类豹豹碰碰大作战成就没有捷径，靠的是手感积累，推荐在训练场反复打磨同一套弹射路线。</p>
+          <div class="meta"><span>共 12 条</span><span>难度 ★★★</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="list" aria-labelledby="listTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Achievement Codex</div>
+        <h2 id="listTitle">成就图鉴：筛选、检索与逐条核对</h2>
+        <p>下方为豹豹碰碰大作战成就的高频条目摘录，支持按类型筛选与关键词检索。点击“标记完成”可记录你的个人进度，进度会实时汇总到页面底部的进度面板中。</p>
+      </div>
+
+      <div class="tabs" role="group" aria-label="成就类型筛选">
+        <button class="tab" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tab" data-filter="主线" aria-pressed="false">主线</button>
+        <button class="tab" data-filter="隐藏" aria-pressed="false">隐藏</button>
+        <button class="tab" data-filter="收集" aria-pressed="false">收集</button>
+        <button class="tab" data-filter="活动" aria-pressed="false">活动</button>
+        <button class="tab" data-filter="技巧" aria-pressed="false">技巧</button>
+      </div>
+      <div class="search-row">
+        <input type="search" id="achSearch" placeholder="搜索成就名称或解锁条件，例如：连锁、蓄力、首胜" aria-label="搜索成就名称或解锁条件">
+        <span class="count-hint" id="countHint">共 12 条结果</span>
+      </div>
+
+      <div class="grid" id="achList" style="gap:.9rem">
+        <article class="ach" data-type="主线" data-key="初出茅庐 首胜 新手 教学">
+          <div class="icon" aria-hidden="true">🏅</div>
+          <div>
+            <h3>初出茅庐</h3>
+            <p>完成第一场标准对局并取得胜利。新手引导结束后即可挑战，推荐先在训练场熟悉蓄力条与弹射角度。</p>
+            <div class="tags"><span class="pill">主线</span><span class="pill">难度 ★☆☆</span></div>
+          </div>
+          <div class="ach-actions">
+            <button class="mini-btn done-btn" type="button">标记完成</button>
+          </div>
+        </article>
+
+        <article class="ach" data-type="主线" data-key="三连碰 连锁 连击 碰撞">
+          <div class="icon" aria-hidden="true">💫</div>
+          <div>
+            <h3>三连碰</h3>
+            <p>单回合内完成三次有效碰撞连锁。关键在于第一下把目标推向障碍物，借助反弹形成二次位移，第三下收尾要稳。</p>
+            <div class="tags"><span class="pill">主线</span><span class="pill">难度 ★★☆</span></div>
+          </div>
+          <div class="ach-actions">
+            <button class="mini-btn done-btn" type="button">标记完成</button>
+          </div>
+        </article>
+
+        <article class="ach" data-type="技巧" data-key="极限蓄力 满蓄力 精准 角度">
+          <div class="icon" aria-hidden="true">🎯</div>
+          <div>
+            <h3>极限蓄力</h3>
+            <p>在蓄力条达到 98% 以上的窗口释放，并成功命中指定区域。手滑党建议关掉高帧率特效，减少视觉干扰。</p>
+            <div class="tags"><span class="pill">技巧</span><span class="pill">难度 ★★★</span></div>
+          </div>
+          <div class="ach-actions">
+            <button class="mini-btn done-btn" type="button">标记完成</button>
+          </div>
+        </article>
+
+        <article class="ach" data-type="隐藏" data-key="月影反弹 隐藏 夜间地图 反弹">
+          <div class="icon" aria-hidden="true">🌙</div>
+          <div>
+            <h3>月影反弹</h3>
+            <p>在夜间地图连续两次只依靠墙壁反弹命中目标，中间不触碰任何辅助道具。触发后成就面板会出现月光图标。</p>
+            <div class="tags"><span class="pill hide">隐藏</span><span class="pill">难度 ★★★</span></div>
+          </div>
+          <div class="ach-actions">
+            <button class="mini-btn done-btn" type="button">标记完成</button>
+          </div>
+        </article>
+
+        <article class="ach" data-type="隐藏" data-key="静默收场 隐藏 零失误 无道具">
+          <div class="icon" aria-hidden="true">🤫</div>
+          <div>
+            <h3>静默收场</h3>
+            <p>整局不使用任何道具并获胜。看似苛刻，但只要选对稳健路线、放弃花哨连击，通关难度会明显下降。</p>
+            <div class="tags"><span class="pill hide">隐藏</span><span class="pill">难度 ★★★</span></div>
+          </div>
+          <div class="ach-actions">
+            <button class="mini-btn done-btn" type="button">标记完成</button>
+          </div>
+        </article>
+
+        <article class="ach" data-type="收集" data-key="图鉴初成 收集 外观 角色">
+          <div class="icon" aria-hidden="true">📚</div>
+          <div>
+            <h3>图鉴初成</h3>
+            <p>累计解锁 20 个角色外观。日常任务与活动商店是主要来源，重复外观会自动折算为兑换券，不必担心浪费。</p>
+            <div class="tags"><span class="pill hot">收集</span><span class="pill">难度 ★★☆</span></div>
+          </div>
+          <div class="ach-actions">
+            <button class="mini-btn done-btn" type="button">标记完成</button>
+          </div>
+        </article>
+
+        <article class="ach" data-type="收集" data-key="称号收藏家 称号 收集 成就">
+          <div class="icon" aria-hidden="true">🏷️</div>
+          <div>
+            <h3>称号收藏家</h3>
+            <p>获得 20 个不同称号。称号与成就强绑定，清理主线成就时即可顺带推进，属于典型的“顺手拿”条目。</p>
+            <div class="tags"><span class="pill hot">收集</span><span class="pill">难度 ★★☆</span></div>
+          </div>
+          <div class="ach-actions">
+            <button class="mini-btn done-btn" type="button">标记完成</button>
+          </div>
+        </article>
+
+        <article class="ach" data-type="活动" data-key="冬日碰碰 活动 限时 赛季">
+          <div class="icon" aria-hidden="true">❄️</div>
+          <div>
+            <h3>冬日碰碰</h3>
+            <p>在冬日活动地图完成 10 次雪地碰撞。活动期间每日首次通关额外掉落双倍积分，建议集中在前半程完成。</p>
+            <div class="tags"><span class="pill live">活动</span><span class="pill">难度 ★★☆</span></div>
+          </div>
+          <div class="ach-actions">
+            <button class="mini-btn done-btn" type="button">标记完成</button>
+          </div>
+        </article>
+
+        <article class="ach" data-type="活动" data-key="赛季全勤 活动 赛季 打卡">
+          <div class="icon" aria-hidden="true">📆</div>
+          <div>
+            <h3>赛季全勤</h3>
+            <p>单个赛季内累计登录 21 天。补签卡可以弥补少量缺口，但豹豹碰碰大作战成才成就条目判定以自然日为准，别拖到赛季末。</p>
+            <div class="tags"><span class="pill live">活动</span><span class="pill">难度 ★☆☆</span></div>
+          </div>
+          <div class="ach-actions">
+            <button class="mini-btn done-btn" type="button">标记完成</button>
+          </div>
+        </article>
+
+        <article class="ach" data-type="主线" data-key="百战不殆 场次 累计 对局">
+          <div class="icon" aria-hidden="true">⚔️</div>
+          <div>
+            <h3>百战不殆</h3>
+            <p>累计完成 100 场标准对局。胜负都计入，是最稳的成就来源。建议与日常任务一起做，避免单纯刷场次。</p>
+            <div class="tags"><span class="pill">主线</span><span class="pill">难度 ★☆☆</span></div>
+          </div>
+          <div class="ach-actions">
+            <button class="mini-btn done-btn" type="button">标记完成</button>
+          </div>
+        </article>
+
+        <article class="ach" data-type="技巧" data-key="一碰定音 决胜 一击 收尾">
+          <div class="icon" aria-hidden="true">🔨</div>
+          <div>
+            <h3>一碰定音</h3>
+            <p>在最终回合用单次碰撞完成全部剩余目标。要求对手残局血量恰好卡在阈值，多打几次总会遇到。</p>
+            <div class="tags"><span class="pill">技巧</span><span class="pill">难度 ★★★</span></div>
+          </div>
+          <div class="ach-actions">
+            <button class="mini-btn done-btn" type="button">标记完成</button>
+          </div>
+        </article>
+
+        <article class="ach" data-type="隐藏" data-key="双豹同框 隐藏 双人 协同">
+          <div class="icon" aria-hidden="true">🐆</div>
+          <div>
+            <h3>双豹同框</h3>
+            <p>双人模式中，双方在同一回合各触发一次连锁。找固定搭档最有效率，野队则需要一点运气。</p>
+            <div class="tags"><span class="pill hide">隐藏</span><span class="pill">难度 ★★★</span></div>
+          </div>
+          <div class="ach-actions">
+            <button class="mini-btn done-btn" type="button">标记完成</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="achEmpty">没有匹配的成就条目，试试更换关键词或切换筛选类型。</div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Unlock Guide</div>
+        <h2 id="guideTitle">豹豹碰碰大作战成就解锁指南</h2>
+        <p>把“看不出来条件”的成就拆成可复现步骤。以下经验来自大量对局复盘，针对最容易被卡住的几类目标给出明确路线。</p>
+      </div>
+      <div class="article-flow">
+        <h3>一、先清主线，再做隐藏</h3>
+        <p>主线成就负责铺路，绝大多数基础操作会在推进过程中自然点亮。豹豹碰碰大作战成就的设计逻辑是“先让你熟悉节奏，再给你挑战”。开局阶段不必刻意追求隐藏成就，先把蓄力、角度、反弹这三项基本功练顺，隐藏成就的触发条件往往会顺带满足。</p>
+        <ul>
+          <li>首周目标：完成全部教学成就与 30 场标准对局。</li>
+          <li>次周目标：清空主线推进型成就，顺手拿到大部分收集类。</li>
+          <li>之后目标：逐条攻克隐藏与技巧类，每次只专注一到两条。</li>
+        </ul>
+
+        <h3>二、隐藏成就的触发逻辑</h3>
+        <p>隐藏成就不会在列表里显示条件，但触发判定通常围绕三个维度：碰撞次数、路径特征、道具使用情况。理解这一点后，很多豹豹碰碰大作战成就就能通过控制变量来倒推。例如“月影反弹”要求只靠墙壁反弹命中，那么只要在夜间地图刻意避开心形加速带即可。</p>
+        <div class="callout">小技巧：在训练场把同一套弹射路线重复十次，比在实战里试三十次更有效。隐藏成就看的是稳定性，不是灵感。</div>
+
+        <h3>三、收集类成就的长期管理</h3>
+        <p>收集类成就看似佛系，但最容易在赛季切换时留下缺口。建议建立一张简单的表格，记录角色外观、称号、道具图鉴三类数量，每周更新一次。豹豹碰碰大作战成就中收集条目占比不低，缺口明确之后，日常任务的优先级也能排得更清楚。</p>
+        <ol>
+          <li>每周一记录三类收集数量，标出距下一档的差值。</li>
+          <li>优先兑换限时外观，常驻内容随时能补。</li>
+          <li>重复外观折算的兑换券集中使用，别零散花掉。</li>
+        </ol>
+
+        <h3>四、活动成就的时间窗</h3>
+        <p>活动成就带有明显的时间属性，错过的代价是等待复刻。豹豹碰碰大作战成就中的活动条目通常分基础档与高分档，基础档在活动首周即可完成，高分档需要持续参与。合理做法是先把基础档拿满，再根据剩余时间决定是否冲高分档，而不是一开始就死磕。</p>
+
+        <h3>五、技巧类成就的练习方法</h3>
+        <p>精准类成就依赖肌肉记忆。把“极限蓄力”这类目标拆成两个动作：先练习在蓄力条 95% 附近稳定松手，再练习在不同角度下的落点预判。两者分开练，比一次练全套更快见效。许多玩家卡在豹豹碰碰大作战成就的精度类条目，问题往往不在手速，而在于没把动作拆解。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="progress" aria-labelledby="progressTitle">
+    <div class="wrap">
+      <div class="panel">
+        <div class="eyebrow" style="color:var(--accent-2)">Progress Tracker</div>
+        <h2 id="progressTitle">我的成就进度</h2>
+        <p>在图鉴中点击“标记完成”即可更新进度。本页面仅记录当前浏览会话内的勾选状态，用于整理你的待办清单。</p>
+        <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="成就完成进度" id="progressBar">
+          <i id="progressFill"></i>
+        </div>
+        <div class="progress-meta">
+          <span id="progressText">已完成 0 / 12 条</span>
+          <span>建议每日推进 2 至 3 条</span>
+        </div>
+        <div class="progress-actions">
+          <button class="btn btn-primary" id="resetBtn" type="button">重置进度</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Field Notes</div>
+        <h2 id="newsTitle">成就动态与实战札记</h2>
+        <p>围绕豹豹碰碰大作战成就的近期观察、版本变化与玩家反馈整理，帮助你判断哪些条目值得优先投入。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="pill live">12 月 1 日</span>
+          <h3>冬季版本成就判定微调</h3>
+          <p>雪地地图的反弹判定范围略有放宽，“月影反弹”类成就的成功率明显提升。想在冬季版本收尾隐藏成就的玩家可以趁这段时间集中处理。</p>
+          <div class="meta"><span>版本观察</span><span>3 分钟阅读</span></div>
+        </article>
+        <article class="card">
+          <span class="pill hot">11 月 26 日</span>
+          <h3>双人模式成就是否值得专门刷</h3>
+          <p>协同类成就数量不多，但部分条目需要默契配合。若没有固定搭档，建议先完成单人可解的部分，把双人条目留到周末组队时段。</p>
+          <div class="meta"><span>打法建议</span><span>4 分钟阅读</span></div>
+        </article>
+        <article class="card">
+          <span class="pill">11 月 18 日</span>
+          <h3>收集党的一周记录</h3>
+          <p>以一周为周期记录外观与称号缺口，结果发现真正拖慢进度的是称号而非外观。调整兑换顺序后，收集类成就的完成速度提升接近三成。</p>
+          <div class="meta"><span>玩家手记</span><span>5 分钟阅读</span></div>
+        </article>
+        <article class="card">
+          <span class="pill">11 月 9 日</span>
+          <h3>精度类成就的练习顺序</h3>
+          <p>先固定角度、再调蓄力，最后加入移动目标。这个顺序比随机练习更省时间，尤其适合刚接触豹豹碰碰大作战的玩家。</p>
+          <div class="meta"><span>训练方法</span><span>3 分钟阅读</span></div>
+        </article>
+        <article class="card">
+          <span class="pill hide">10 月 30 日</span>
+          <h3>隐藏成就的常见误解</h3>
+          <p>“不使用道具”不等于“不使用技能”，两者判定分开。弄清这条边界后，不少玩家反馈原本卡住的条目一次就过了。</p>
+          <div class="meta"><span>规则澄清</span><span>4 分钟阅读</span></div>
+        </article>
+        <article class="card">
+          <span class="pill">10 月 21 日</span>
+          <h3>赛季末冲刺的优先级</h3>
+          <p>赛季结束前一周，优先处理带时间戳的活动成就，其次补主线，最后再考虑精度类。倒过来安排，往往会留下遗憾。</p>
+          <div class="meta"><span>赛季规划</span><span>3 分钟阅读</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="table" aria-labelledby="tableTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Difficulty Table</div>
+        <h2 id="tableTitle">成就难度与预计耗时对照</h2>
+        <p>按类型给出平均耗时与推荐顺序，便于安排每周的成就推进节奏。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>豹豹碰碰大作战成就难度对照（2026 冬季数据）</caption>
+          <thead>
+            <tr><th scope="col">成就类型</th><th scope="col">条目数量</th><th scope="col">平均耗时</th><th scope="col">推荐顺序</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>主线推进</td><td>62</td><td>1 至 3 小时</td><td>第一优先</td></tr>
+            <tr><td>收集图鉴</td><td>33</td><td>跨周累计</td><td>第一优先</td></tr>
+            <tr><td>社交协同</td><td>18</td><td>2 至 4 小时</td><td>第二优先</td></tr>
+            <tr><td>活动限时</td><td>9</td><td>活动期内</td><td>按开启时间</td></tr>
+            <tr><td>技巧精度</td><td>12</td><td>3 至 6 小时</td><td>第三优先</td></tr>
+            <tr><td>隐藏触发</td><td>24</td><td>不定，需尝试</td><td>第三优先</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于豹豹碰碰大作战成就的高频疑问，集中回答如下。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">隐藏成就是否会在赛季结束后消失？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不会。隐藏成就属于常驻内容，赛季切换不影响其存在，但相关地图轮换可能变化，建议在地图开放的周期内完成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">标记完成会影响其他玩家的数据吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不会。本页面的标记仅用于本地整理清单，不会同步到任何游戏账号。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">活动成就错过复刻要等多久？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>视活动类型而定，季节性活动通常在次年同期复刻，小型主题活动则可能以轮换形式返场。关注成就面板的时间戳提示最准确。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">单人能拿满全部成就吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>大部分可以。协同类成就中约有三到四条需要双人配合，其余均可单人完成。没有固定搭档时，可先清理单人部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些成就显示已达成却没有奖励？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>部分成就只计入总分与称号，不单独发放道具奖励。可在成就面板查看条目说明，奖励类型会有明确标注。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>豹豹碰碰大作战成就</h3>
+        <p>专注整理豹豹碰碰大作战成就的解锁条件、打法路线与进度管理方法，为玩家提供可执行的清单式参考。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">成就概览</a></li>
+          <li><a href="#list">成就图鉴</a></li>
+          <li><a href="#guide">解锁指南</a></li>
+          <li><a href="#progress">进度管理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门条目</h3>
+        <ul>
+          <li><a href="#list">隐藏成就触发条件</a></li>
+          <li><a href="#list">技巧类成就练习</a></li>
+          <li><a href="#news">冬季版本动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <ul>
+          <li>更新日期：2026 年 12 月 3 日</li>
+          <li>条目数据：共收录 128 条</li>
+          <li>适用范围：标准对局与限时活动</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 豹豹碰碰大作战成就资料页</span>
+      <span>内容仅供玩家参考与整理使用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "豹豹碰碰大作战成就",
+  "url": "https://www.baobaopengpeng.example/achievements",
+  "description": "豹豹碰碰大作战成就全收录，包含主线、隐藏、收集与限时活动成就的解锁条件与打法指南。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "豹豹碰碰大作战成就资料页"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "隐藏成就是否会在赛季结束后消失？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不会。隐藏成就属于常驻内容，赛季切换不影响其存在，但相关地图轮换可能变化，建议在地图开放的周期内完成。"}
+    },
+    {
+      "@type": "Question",
+      "name": "活动成就错过复刻要等多久？",
+      "acceptedAnswer": {"@type": "Answer", "text": "视活动类型而定，季节性活动通常在次年同期复刻，小型主题活动则可能以轮换形式返场。"}
+    },
+    {
+      "@type": "Question",
+      "name": "单人能拿满全部成就吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "大部分可以。协同类成就中约有三到四条需要双人配合，其余均可单人完成。"}
+    }
+  ]
+}
+</script>
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '关闭 ▴' : '菜单 ▾';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ▾';
+      }
+    });
+  }
+
+  /* ---------- 成就筛选与搜索 ---------- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var achItems = Array.prototype.slice.call(document.querySelectorAll('#achList .ach'));
+  var searchInput = document.getElementById('achSearch');
+  var countHint = document.getElementById('countHint');
+  var emptyEl = document.getElementById('achEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    achItems.forEach(function(item){
+      var type = item.getAttribute('data-type') || '';
+      var key = (item.getAttribute('data-key') || '') + ' ' + item.textContent;
+      var typeOk = (currentFilter === 'all') || (type === currentFilter);
+      var kwOk = !kw || key.toLowerCase().indexOf(kw) !== -1;
+      if(typeOk && kwOk){
+        item.style.display = '';
+        visible++;
+      } else {
+        item.style.display = 'none';
+      }
+    });
+    if(countHint) countHint.textContent = '共 ' + visible + ' 条结果';
+    if(emptyEl) emptyEl.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      currentFilter = tab.getAttribute('data-filter') || 'all';
+      tabs.forEach(function(t){ t.setAttribute('aria-pressed', t === tab ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+  applyFilter();
+
+  /* ---------- 完成标记 + 进度 ---------- */
+  var doneBtns = Array.prototype.slice.call(document.querySelectorAll('.done-btn'));
+  var progressFill = document.getElementById('progressFill');
+  var progressText = document.getElementById('progressText');
+  var progressBar = document.getElementById('progressBar');
+  var resetBtn = document.getElementById('resetBtn');
+
+  function updateProgress(){
+    var done = 0;
+    doneBtns.forEach(function(btn){
+      if(btn.classList.contains('done')){
+        done++;
+        btn.textContent = '已完成 ✓';
+      } else {
+        btn.textContent = '标记完成';
+      }
+    });
+    var total = doneBtns.length || 1;
+    var pct = Math.round(done / total * 100);
+    if(progressFill) progressFill.style.width = pct + '%';
+    if(progressText) progressText.textContent = '已完成 ' + done + ' / ' + doneBtns.length + ' 条';
+    if(progressBar) progressBar.setAttribute('aria-valuenow', String(pct));
+  }
+
+  doneBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('done');
+      updateProgress();
+      showToast(on ? '已标记为完成，进度已更新' : '已取消完成标记');
+    });
+  });
+
+  if(resetBtn){
+    resetBtn.addEventListener('click', function(){
+      doneBtns.forEach(function(b){ b.classList.remove('done'); });
+      updateProgress();
+      showToast('进度已重置');
+    });
+  }
+  updateProgress();
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function fallbackCopy(){
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.setAttribute('readonly','');
+          ta.style.position = 'absolute';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast('链接已复制到剪贴板');
+        }catch(err){
+          showToast('复制失败，请手动复制地址栏链接');
+        }
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+    });
+  }
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqQuestions = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqQuestions.forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentNode;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        if(answer) answer.style.maxHeight = '0px';
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        if(answer) answer.style.maxHeight = answer.scrollHeight + 30 + 'px';
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+</body>
+</html>
